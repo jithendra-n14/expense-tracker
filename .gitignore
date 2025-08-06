@@ -1,0 +1,9 @@
+# Root level ignores
+node_modules/
+.env
+*.xlsx
+logs/
+dist/
+.vscode/
+.idea/
+.DS_Store
